@@ -1,0 +1,23 @@
+# Markdown Cheat Sheet
+- `# Title`: Heading level 1 (Jupyter uses headings to build the table of contents).
+- `## Section` / `### Subsection`: Heading levels 2 and 3.
+- `**bold**`: Bold text.
+- `*italic*`: Italic text.
+- `~~strike~~`: Strikethrough text.
+- `` `code` ``: Inline code.
+- `- item`: Bullet list item (indent 2 spaces to nest).
+- `1. item`: Numbered list item.
+- `[text](https://url)`: Link.
+- `![alt text](path/to/image.png)`: Image.
+- `> text`: Blockquote / callout.
+- `---`: Horizontal divider.
+- `` ```bash `` ... `` ``` ``: Fenced code block with syntax highlighting (display only, does not run).
+- `| A | B |` + `|---|---|`: Table header row and separator row.
+- `- [ ] task`: Checkbox task list item (GitHub, Obsidian).
+- `$E = mc^2$`: Inline math (Jupyter, Obsidian).
+- `$$ ... $$`: Math on its own centered line.
+- `<span style="color:red">text</span>`: Raw HTML for anything Markdown can't do.
+- Blank line between lines: Starts a new paragraph (a single line break does NOT).
+- `Esc` then `M` / `Y`: Jupyter: switch cell to Markdown / back to Code.
+- `Esc` then `A` / `B`: Jupyter: insert cell above / below.
+- `Shift+Enter`: Jupyter: render Markdown or run code.
